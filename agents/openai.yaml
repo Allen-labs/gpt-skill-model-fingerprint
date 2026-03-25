@@ -1,0 +1,7 @@
+interface:
+  display_name: "GPT Model Fingerprint"
+  short_description: "Check GPT API authenticity"
+  default_prompt: "Use $gpt-skill-model-fingerprint to analyze whether a GPT-compatible API appears genuine OpenAI and produce a concise report."
+
+policy:
+  allow_implicit_invocation: true
